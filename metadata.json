@@ -1,0 +1,6 @@
+{
+  "name": "California Islamic Center Kiosk",
+  "description": "Touchscreen kiosk interface for California Islamic Center in Lodi, California featuring live prayer times, Iqamah countdown, photo gallery, and MOHID card reader donation flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
